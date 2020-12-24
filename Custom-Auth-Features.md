@@ -1,6 +1,4 @@
-When I started working on Django there is the only authentication using a username available. But these days when we use our rest API for Mobile devices or Web technologies like Angular, React it is very difficult to verify users. Then I decided to develop Django rest API with custom authentication, where users can login with email or mobile number. here users can pass Email or Mobile in a single Text box and the server detects and authorize. User Email or mobile verified with OTP and after successful verification user can login and get the token. The generated OTP only valid for some minutes which is configurable. For the generation of Authentication Token, I use the JWT library which is used for established authentication between a client (Mobile or Web) and sever (Backend Server). 
-
-
+# Features
 
 1. User Registration:
 
